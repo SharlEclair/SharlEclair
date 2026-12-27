@@ -21,9 +21,8 @@ Open to data engineering roles in Melbourne.
 
 <p><a href="https://github.com/SharlEclair/f1-pitwall-platform">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/f1-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="./assets/f1-light.svg">
-<img src="./assets/f1-dark.svg" width="100%" alt="A Formula 1 car from above with air streaming over it, drawn in text characters">
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/f1-still.png">
+<img src="./assets/f1.webp" width="100%" alt="A glowing Formula 1 car seen from above, moving through dark water that streams around it">
 </picture>
 </a></p>
 
@@ -37,9 +36,8 @@ Formula 1 produces a lot of live timing data, and some of it is wrong. This pipe
 
 <p><a href="https://github.com/SharlEclair/adaptive-fraud-sentinel">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/fraud-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="./assets/fraud-light.svg">
-<img src="./assets/fraud-dark.svg" width="100%" alt="Card payments streaming through two gates, with fraudulent ones turning red and dropping out">
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/fraud-still.png">
+<img src="./assets/fraud.webp" width="100%" alt="Card payments shown as a school of small fish swimming through two curtains of light. Fraudulent ones turn red and sink, uncertain ones turn gold until the second curtain settles them">
 </picture>
 </a></p>
 
@@ -53,9 +51,8 @@ An estimated **$130,148** saved on **99,985** unseen payments, at a **0.5%** fal
 
 <p><a href="https://github.com/SharlEclair/transit-desert-platform">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/transit-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="./assets/transit-light.svg">
-<img src="./assets/transit-dark.svg" width="100%" alt="A route lighting up through a dark street grid">
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/transit-still.png">
+<img src="./assets/transit.webp" width="100%" alt="Light spreading through a dark street grid until the fastest route glows pink">
 </picture>
 </a></p>
 
@@ -69,9 +66,8 @@ Some parts of a city are hard to get out of without a car. I split Mumbai into s
 
 <p><a href="https://github.com/SharlEclair/harvest-surprise">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/harvest-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="./assets/harvest-light.svg">
-<img src="./assets/harvest-dark.svg" width="100%" alt="A reservoir between hills filling and draining, with rice fields beside it">
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/harvest-still.png">
+<img src="./assets/harvest.webp" width="100%" alt="A glowing reservoir between hills filling and draining, with rice fields beside it turning green">
 </picture>
 </a></p>
 
@@ -85,9 +81,8 @@ The water also helped predict how much rice farmers plant, even in years the mod
 
 <p><a href="https://github.com/SharlEclair/home-credit-agent">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/sql-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="./assets/sql-light.svg">
-<img src="./assets/sql-dark.svg" width="100%" alt="A ribbon of query text that snaps, turns red, then mends in gold">
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/sql-still.png">
+<img src="./assets/sql.webp" width="100%" alt="A glowing ribbon of database query text that snaps, turns red, then mends in gold">
 </picture>
 </a></p>
 
