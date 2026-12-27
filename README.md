@@ -1,8 +1,7 @@
 <p><a href="https://ashwinpillai.vercel.app">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-<img src="./assets/hero-dark.svg" width="100%" alt="Ashwin Pillai. Two hands drawn in text characters reach for each other and a spark jumps between them">
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-still.png">
+<img src="./assets/hero.webp" width="100%" alt="Ashwin Pillai. A glowing jellyfish swims behind the name in a dark blue sea, with small fish and a comb jelly nearby">
 </picture>
 </a></p>
 
